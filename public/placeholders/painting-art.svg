@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <rect width="1200" height="800" fill="#F26F21"/>
+  <circle cx="1080" cy="90" r="260" fill="#F58A4B"/>
+  <circle cx="110" cy="760" r="300" fill="#E0601A"/>
+  <circle cx="300" cy="180" r="18" fill="#FFF1E8" opacity=".6"/>
+  <circle cx="380" cy="250" r="10" fill="#FFF1E8" opacity=".5"/>
+  <g transform="rotate(-12 760 430)">
+    <path d="M760 250c150 0 260 70 260 170 0 70-60 70-95 70-40 0-55 25-50 60 6 40-25 70-115 70-150 0-280-90-280-200s130-170 280-170z" fill="#FFF7F1"/>
+    <circle cx="880" cy="470" r="34" fill="#F26F21"/>
+    <circle cx="640" cy="360" r="38" fill="#06415F"/>
+    <circle cx="755" cy="330" r="34" fill="#6CB33F"/>
+    <circle cx="865" cy="360" r="30" fill="#FFC94D"/>
+    <circle cx="610" cy="480" r="32" fill="#DC5F15"/>
+  </g>
+  <g transform="rotate(38 470 520)">
+    <rect x="455" y="360" width="30" height="300" rx="15" fill="#06415F"/>
+    <rect x="452" y="320" width="36" height="56" rx="6" fill="#D5E6EF"/>
+    <path d="M452 322c0-40 18-70 18-70s18 30 18 70z" fill="#042C41"/>
+  </g>
+</svg>
