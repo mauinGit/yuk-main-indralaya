@@ -13,11 +13,12 @@ export function isSupabaseConfigured() {
 
 /**
  * Mode contoh: Supabase belum diisi dan tidak berjalan di Vercel.
- * Di Vercel, Supabase yang belum diisi tetap dianggap error (build gagal),
- * jadi data contoh tidak pernah tampil di website yang sudah online.
+ * Di Vercel, Supabase yang belum diisi dianggap error (build gagal) supaya data
+ * contoh tidak tampil di website sungguhan. Untuk preview tanpa Supabase,
+ * set DEMO_MODE=1 di Vercel (data di memori, bisa ter-reset sewaktu-waktu).
  */
 export function isDemoMode() {
-  return !isSupabaseConfigured() && process.env.VERCEL !== "1";
+  return !isSupabaseConfigured() && (process.env.VERCEL !== "1" || process.env.DEMO_MODE === "1");
 }
 
 export function getSupabaseEnv() {

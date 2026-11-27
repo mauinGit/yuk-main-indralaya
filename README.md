@@ -31,7 +31,7 @@ Kalau `NEXT_PUBLIC_SUPABASE_URL` / `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` di `.e
 | Admin | `admin@yukmain.id` | `admin123` |
 | Anggota | `anggota@yukmain.id` | `anggota123` |
 
-Mode contoh tidak pernah aktif di Vercel: tanpa variabel Supabase, build di Vercel akan gagal.
+Di Vercel, tanpa variabel Supabase build akan gagal, kecuali untuk **preview tanpa Supabase**: tambahkan environment variable `DEMO_MODE` = `1`. Data contoh disimpan di memori server Vercel, jadi perubahan (daftar kegiatan, edit admin, akun baru) bisa ter-reset sewaktu-waktu; akun contoh di atas tetap bisa dipakai. Hapus `DEMO_MODE` begitu Supabase sudah diisi.
 
 ## Database
 
